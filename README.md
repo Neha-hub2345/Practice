@@ -357,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/Neha-hub2345/Practice/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Neha-hub2345/Practice/tree/master/0876-middle-of-the-linked-list) |
 ## Quicksort
 |  |
@@ -383,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/Neha-hub2345/Practice/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Neha-hub2345/Practice/tree/master/0231-power-of-two) |
 | [1922-count-good-numbers](https://github.com/Neha-hub2345/Practice/tree/master/1922-count-good-numbers) |
 ## Bracket Sequences
